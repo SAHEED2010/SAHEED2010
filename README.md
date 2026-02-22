@@ -1,6 +1,6 @@
 <div align="center">
-  <h2>Yusuf Saheed</h2>
-  <h3 style="color: #4ade80">Full Stack Engineer | AI Systems Builder | Infrastructure Thinker</h3>
+  <h2>Hi, I'm Yusuf Saheed <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" alt="wave"></h2>
+  <h3 style="color: #4ade80">Full Stack Developer | AI & ML Engineer | Systems Builder</h3>
 
   <p>
     <strong>Building systems that work where infrastructure is weak.</strong>
@@ -110,6 +110,14 @@ Whether you want to discuss offline-first engineering, system architecture, or a
 <div align="center">
   <i>"Building systems that work where infrastructure is weak."</i>
 </div>
+
+---
+
+### 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SAHEED2010&bg_color=0d1117&color=4ade80&line=4ade80&point=FFFFFF&area=true&hide_border=true&title_color=4ade80" alt="Yusuf's contribution graph" />
+</p>
 
 <br>
 
