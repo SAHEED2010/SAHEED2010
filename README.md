@@ -85,8 +85,19 @@ Open to internships, junior engineering roles and freelance contracts — and to
 
 [Email](mailto:yusufsaheed2012@gmail.com) · [WhatsApp](https://wa.me/2348106249995) · [Portfolio](https://yusuf-saheed-portfolio.vercel.app)
 
+---
+
+### Contribution activity
+
 <div align="center">
-  <br>
+  <img src="https://ghchart.rshah.org/4ade80/SAHEED2010" alt="Yusuf Saheed's GitHub contribution chart" width="100%" />
+  <br><br>
+  <img src="https://streak-stats.demolab.com/?user=SAHEED2010&theme=dark&hide_border=true&ring=4ade80&fire=4ade80&currStreakLabel=4ade80&sideNums=FFFFFF&sideLabels=FFFFFF&dates=8b949e" alt="Contribution streak" />
+</div>
+
+---
+
+<div align="center">
   <img src="https://img.shields.io/github/followers/SAHEED2010?style=flat&label=Followers&color=4ade80" alt="GitHub followers" />
   <img src="https://img.shields.io/github/stars/SAHEED2010?style=flat&label=Stars&color=4ade80" alt="GitHub stars" />
   <br><br>
